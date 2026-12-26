@@ -1,0 +1,132 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: ghostwhite;
+  padding: 2rem;
+}
+
+.container{
+  max-width: 1200px;
+  margin: auto;
+}
+
+header{
+  text-align: center;
+  padding-bottom: 3rem;
+}
+
+.brand-name{
+  font-weight: bold;
+  color: darkgoldenrod;
+  font-size: 3rem;
+}
+
+.tagline{
+  font-style: italic;
+  color: red;
+  font-size: 1.2rem;
+}
+
+.gallery{
+  position: relative;
+}
+
+.gallery input{
+  display: none;
+}
+
+.images{
+  position: relative;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.images img{
+  display: none;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 15px;
+}
+
+.img{
+  
+}
+
+#img1:checked ~ .images #slide1,
+#img2:checked ~ .images #slide2,
+#img3:checked ~ .images #slide3,
+#img4:checked ~ .images #slide4,
+#img5:checked ~ .images #slide5,
+#img6:checked ~ .images #slide6{
+  display: block;
+}
+
+.thumbnails{
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.thumbnails img{
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.product-info{
+  
+  flex: 1;
+  
+}
+
+.product-info h2{
+  font-size: 2rem;
+  color: blueviolet;
+ 
+}
+
+.product-info p{
+  margin: 1rem;
+  line-height: 1;
+  color: lightgrey ;
+  font-weight: bold;
+  
+  
+}
+
+.price{
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: darkgoldenrod;
+  margin-bottom: 1rem;
+}
+
+button{
+  background: red;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 5px;
+  cursor:pointer;
+  font-size: 1rem;
+  
+}
+
+.thumbnails img{
+  transition: transform 0.3s;
+}
+
+.thumbnails img:hover{
+  transform: scale(1.1)
+}
+
